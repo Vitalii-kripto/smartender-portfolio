@@ -41,3 +41,12 @@ flowchart TD
 
 ## English
 Smartender is an AI-assisted tender-management application covering procurement search, CRM, document extraction, technical product matching, legal review and commercial calculations. Its high-level architecture combines a React/TypeScript interface, FastAPI, SQLAlchemy/SQLite and LLM APIs. The screenshots illustrate actual workflows, including uncertainty indicators; the project remains under active development. My contribution includes requirements, AI-assisted implementation, integration, testing and review. This repository is a documentation-only showcase.
+
+## Дополнительные экраны / More screenshots
+Рабочие финансовые сведения и данные сделок скрыты в публичной версии.
+
+![Dashboard](dashboard.jpg)
+
+![CRM](crm.jpg)
+
+[Workflow and validation example / Сценарий и проверки](WORKFLOW.md)
